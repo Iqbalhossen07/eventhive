@@ -5,7 +5,7 @@ A scalable, modular backend API for managing community events, ticket reservatio
 ## Links
 
 - **GitHub Repository:** https://github.com/Iqbalhossen07/eventhive
-- **Live Deployment URL:** _Pending deployment (Render / Railway / Vercel)_
+- **Live Deployment URL:** https://eventhive-boph.onrender.com
 - **Technical Interview Video:** _Pending upload (Google Drive / YouTube Unlisted)_
 
 ---
