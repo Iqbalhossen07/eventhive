@@ -9,8 +9,8 @@ interface PgErrorLike {
 const isJsonSyntaxError = (err: unknown): err is SyntaxError & { status: number } => {
   return (
     err instanceof SyntaxError &&
-    typeof (err as { status?: unknown }).status === "number" &&
-    (err as { status: number }).status === 400
+    "status" in err &&
+    (err as SyntaxError & { status?: unknown }).status === 400
   );
 };
 
